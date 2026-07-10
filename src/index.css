@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    /* ตั้งค่าเริ่มต้นให้พื้นหลังและตัวหนังสือดูสมูทขึ้น */
+    @apply antialiased transition-colors duration-300;
+  }
+}
+
+/* ซ่อน Scrollbar เล็กน้อยให้ดูพรีเมียมขึ้น */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #475569;
+}
